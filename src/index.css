@@ -1,0 +1,163 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: #828B54;
+  --color-surface: #14170D;
+  --color-sage: #828B54;
+  --color-cream: #F5F2E9;
+  --color-ivory: #F5F2E9;
+  --color-ink: #14170D;
+  --color-amber: #F2AE1C;
+  --color-electric: #F2AE1C;
+  --color-lightblue: #F2AE1C;
+  --color-crimson: #C83A2E;
+  --color-red: #C83A2E;
+  --color-foreground: #14170D;
+  --color-muted-foreground: #1F2414;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Bangers', Impact, system-ui, sans-serif;
+    --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    color-scheme: light dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.65;
+    background-color: #828B54;
+    color: #14170D;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.04em;
+    line-height: 1.08;
+  }
+
+  .font-sans-body {
+    font-family: var(--font-sans);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Warm Sage (#828B54) · Polaroid Ivory · Camera Amber · Film Terracotta */
+.bg-halftone {
+  background-color: #828B54;
+  background-image:
+    radial-gradient(62% 58% at 50% 45%, rgba(168, 177, 112, 0.36), transparent 72%),
+    radial-gradient(rgba(20, 23, 13, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 14px 14px;
+}
+
+.bg-olive-table {
+  background-color: #828B54;
+  background-image:
+    radial-gradient(58% 54% at 48% 44%, rgba(176, 185, 120, 0.42), rgba(130, 139, 84, 0.92) 58%, #6D7642 100%),
+    radial-gradient(rgba(20, 23, 13, 0.07) 1px, transparent 1px);
+  background-size: 100% 100%, 16px 16px;
+}
+
+.bg-olive-panel {
+  background-color: #8D965E;
+  background-image:
+    radial-gradient(72% 78% at 84% 18%, rgba(182, 190, 128, 0.42), rgba(130, 139, 84, 0.94) 60%, #757E49 100%),
+    radial-gradient(rgba(20, 23, 13, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 14px 14px;
+}
+
+.bg-halftone-cream {
+  background-color: #F5F2E9;
+  background-image: radial-gradient(rgba(20, 23, 13, 0.06) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.bg-hazard-stripe {
+  background-color: #8D965E;
+  background-image:
+    radial-gradient(72% 78% at 84% 18%, rgba(182, 190, 128, 0.42), rgba(130, 139, 84, 0.94) 60%, #757E49 100%),
+    radial-gradient(rgba(20, 23, 13, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 14px 14px;
+}
+
+.bg-slate-stripe {
+  background-color: #828B54;
+  background-image:
+    radial-gradient(68% 72% at 80% 22%, rgba(170, 178, 116, 0.35), rgba(130, 139, 84, 0.94) 60%, #6E7744 100%),
+    radial-gradient(rgba(20, 23, 13, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 14px 14px;
+}
+
+.cream-card {
+  background-color: #F5F2E9;
+  color: #14170D;
+  border: 2px solid #14170D;
+}
+
+.shadow-offset-amber {
+  box-shadow: 5px 5px 0 #F2AE1C;
+}
+
+.shadow-offset-blue {
+  box-shadow: 5px 5px 0 #F2AE1C;
+}
+
+.shadow-offset-crimson {
+  box-shadow: 5px 5px 0 #C83A2E;
+}
+
+.shadow-offset-ink {
+  box-shadow: 4px 4px 0 #14170D;
+}
+
+/* Viewfinder corner bracket frame for live AI response stage */
+.viewfinder-stage {
+  position: relative;
+  background-color: #14170D;
+  border: 1px solid #383F25;
+}
+
+.viewfinder-stage::before,
+.viewfinder-stage::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.viewfinder-stage::before {
+  top: -2px;
+  left: -2px;
+  border-top: 3px solid #C83A2E;
+  border-left: 3px solid #C83A2E;
+}
+
+.viewfinder-stage::after {
+  bottom: -2px;
+  right: -2px;
+  border-bottom: 3px solid #F2AE1C;
+  border-right: 3px solid #F2AE1C;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #F5F2E9;
+    color: #14170D;
+  }
+}

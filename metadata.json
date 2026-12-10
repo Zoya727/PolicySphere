@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix Remix PolicySphere — Institutional Policy \u0026 Compliance Platform",
+  "description": "Multi-tenant SaaS platform for college and university policy search with exact citations, AI policy drafting with human-in-the-loop approval, compliance tracking, and faculty clarification workflows.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
